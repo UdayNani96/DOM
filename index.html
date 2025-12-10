@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+        .container>div{
+            background-color: lightblue;
+            border: 2px solid rgb(140, 140, 158);
+            padding: 20px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        .container>div img{
+            width: 150px;
+            height: 150px;
+        }
+        .container > div:hover{
+            background-color: rgb(156, 80, 80);
+        }
+        .container > div button{
+            position: relative;
+            margin-top: 20px;
+            padding: 5px 10px;
+            background-color: navy;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id ="main" class="container"></div>
+    <script src="./index.js"></script>
+</body>
+</html>
